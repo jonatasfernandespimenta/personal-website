@@ -1,5 +1,7 @@
 import { getTranslations } from "next-intl/server";
 
+const email = "jonatasfernandespimenta@gmail.com";
+
 export async function Contact() {
   const t = await getTranslations("contact");
 
@@ -11,13 +13,12 @@ export async function Contact() {
           <h2 className="text-4xl font-bold mb-4">{t("heading")}</h2>
           <p className="text-on-surface-variant mb-12">{t("description")}</p>
           <a
-            href="https://app.pipefy.com/public/form/4id1Zwjt"
-            target="_blank"
-            rel="noopener noreferrer"
+            href={`mailto:${email}`}
             className="inline-block bg-gradient-to-r from-primary to-primary-container text-on-primary-container px-10 py-5 font-bold text-lg hover:brightness-110 transition-all rounded-lg"
           >
             {t("cta")}
           </a>
+          <p className="text-on-surface-variant text-sm mt-6 select-all">{email}</p>
         </div>
       </div>
     </section>
