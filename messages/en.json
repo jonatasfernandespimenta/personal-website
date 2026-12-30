@@ -8,10 +8,10 @@
     "getInTouch": "Get in Touch"
   },
   "hero": {
-    "headline1": "Architecture That Scales.",
-    "headline2": "AI That Ships.",
-    "headline3": "Engineering That Delivers.",
-    "subheadline": "Senior Full-Stack Engineer & AI Architect. I help companies design distributed systems, build production AI features, and ship products that compound — and I mentor developers who want to level up their careers in architecture and AI. 6+ years at enterprise scale.",
+    "headline1": "Products Worth Building.",
+    "headline2": "Architecture That Scales.",
+    "headline3": "AI That Ships.",
+    "subheadline": "Product Engineer & AI Architect. I help companies work out what is worth building, design it, and put it in production. I also mentor developers who want to level up their careers in architecture and AI. 6+ years at enterprise scale.",
     "cta1": "Schedule a Strategy Call",
     "cta2": "See My Work"
   },
@@ -19,10 +19,10 @@
     "label": "Trusted by teams at"
   },
   "positioning": {
-    "heading1": "Architecture + AI.",
+    "heading1": "Product + Architecture + AI.",
     "heading2": "One Senior Engineer.",
     "heading3": "No Agency Overhead.",
-    "description": "I work across the full stack — from system architecture to AI features in production. Whether it's designing a backend, building an AI copilot, or helping a team ship faster, I focus on solving the actual problem with the simplest approach that works.",
+    "description": "I work from customer conversations to production: discovery, architecture, code and the metrics that show whether it helped. Whether it's designing a backend, building an AI copilot, or helping a team ship faster, I focus on solving the actual problem with the simplest approach that works.",
     "stats": {
       "yearsExp": "Years Exp",
       "systems": "Systems",
@@ -44,8 +44,8 @@
       "description": "Designing the right architecture for your problem — not the most complex one. Monoliths when they make sense, microservices when they don't, and the pragmatic middle ground most teams actually need."
     },
     "product": {
-      "title": "Product Engineering",
-      "description": "Full-stack execution from Figma to production. Modern tech stacks built for speed and maintainability."
+      "title": "Product Discovery & Engineering",
+      "description": "From the first customer interview to production. I find the behavior worth changing, build the smallest version that can prove it, and measure what happened."
     },
     "integration": {
       "title": "System Integration",
@@ -54,6 +54,26 @@
     "cto": {
       "title": "Interim CTO",
       "description": "Strategic technical leadership, hiring roadmaps, and engineering culture for startups."
+    }
+  },
+  "process": {
+    "heading": "How I Decide What to Build",
+    "description": "I can build most of my ideas, so the hard part is choosing which ones deserve it.",
+    "listen": {
+      "title": "Listen to who stopped",
+      "description": "I talk to the people who gave up and stay close to their own words. One word can change the question."
+    },
+    "cut": {
+      "title": "Cut to what I need to learn",
+      "description": "The smallest version that answers the doubt, with one place in the product and a known cost to keep."
+    },
+    "measure": {
+      "title": "Measure behavior",
+      "description": "Cohorts before totals. A correlation gives me a hypothesis to test, not a target to force."
+    },
+    "decide": {
+      "title": "Decide, even against myself",
+      "description": "I say in advance what would change my mind. When the data disagrees, I put the old version back."
     }
   },
   "caseStudies": {
@@ -70,7 +90,7 @@
     "resilion": {
       "tag": "AI · IoT · Infrastructure",
       "title": "Infrastructure Intelligence Platform — AI Copilot + IoT Sensor Network",
-      "description": "Key contributor to the Resilion platform, working across multiple systems: helped build the Nexus backend (Hono + PostgreSQL/TimescaleDB), Sentinel monitoring dashboard (Next.js 15 + Mapbox + Three.js), AI Copilot (LangGraph with 15+ tools and intent classification), Ranger data collector agent, and Courier IoT gateway (protocol-agnostic FTP/SFTP/MQTT). Contributed to the design of a 6-model ML ensemble for predictive failure forecasting.",
+      "description": "Key contributor to the Resilion platform, in product and engineering. I set up its product analytics and help run customer discovery. I also helped build the Nexus backend (Hono + PostgreSQL/TimescaleDB), Sentinel monitoring dashboard (Next.js 15 + Mapbox + Three.js), AI Copilot (LangGraph with 15+ tools and intent classification), Ranger data collector agent, and Courier IoT gateway (protocol-agnostic FTP/SFTP/MQTT). Contributed to the design of a 6-model ML ensemble for predictive failure forecasting.",
       "systemsBuilt": "Systems Built",
       "aiTools": "AI Tools",
       "mlModels": "ML Models"
@@ -92,12 +112,12 @@
       "boundedContexts": "Bounded Contexts"
     },
     "pocketbooks": {
-      "tag": "Consumer AI · SaaS",
-      "title": "3 AI Pipelines — Recommendations, Retrospectives & Reading Plans",
-      "description": "Built three production AI pipelines: a two-phase LangGraph agent for reading plans (20-iteration tool-calling loops against Google Books API), a recommendation engine with recency-weighted context (GPT-4o, 7 candidates monthly), and a retrospective generator with 13 structured AI-generated text fields. All async via SQS, premium-gated, multi-language.",
-      "aiSystems": "AI Systems",
-      "agentIterations": "Agent Iterations",
-      "candidateEngine": "Candidate Engine"
+      "tag": "Product · Growth · AI",
+      "title": "Helping People Build a Reading Habit",
+      "description": "I talked to readers who never started, stopped, cancelled or paid, then rebuilt the first days around one small reading. The main metric is people who read on 3 or more days a week. Results compare late September with late December 2026. Behind it: a LangGraph agent for reading plans, a recommendation engine and AI-generated retrospectives.",
+      "habitReaders": "Weekly Habitual Readers",
+      "firstDay": "Read on Day One",
+      "weeklyReaders": "Weekly Readers"
     },
     "solcopernico": {
       "tag": "Solar Energy · Enterprise",

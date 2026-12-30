@@ -6,6 +6,7 @@ import { Hero } from "@/components/hero";
 import { SocialProof } from "@/components/social-proof";
 import { Positioning } from "@/components/positioning";
 import { Services } from "@/components/services";
+import { Process } from "@/components/process";
 import { CaseStudies } from "@/components/case-studies";
 import { Engineering } from "@/components/engineering";
 import { Products } from "@/components/products";
@@ -31,6 +32,7 @@ export default async function Home({
         <Positioning />
         <About />
         <Services />
+        <Process />
         <CaseStudies />
         <Engineering />
         <Mentoring />

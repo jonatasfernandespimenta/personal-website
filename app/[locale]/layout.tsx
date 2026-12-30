@@ -12,9 +12,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "JFP | Architecture & AI Engineering",
+  title: "JFP | Product, Architecture & AI",
   description:
-    "Senior Full-Stack Engineer & AI Architect. I help CTOs and technical founders design distributed systems and build production AI features.",
+    "Product Engineer & AI Architect. I help companies work out what is worth building, design it, and put it in production.",
 };
 
 export function generateStaticParams() {

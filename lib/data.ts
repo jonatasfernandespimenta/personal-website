@@ -21,7 +21,7 @@ export const services = [
   },
   {
     key: "product",
-    tags: ["NestJS", "React", "Next.js", "TypeScript"],
+    tags: ["Discovery", "Growth", "NestJS", "React", "Next.js"],
     icon: "deployed_code",
   },
   {
@@ -37,6 +37,18 @@ export const services = [
 ];
 
 export const caseStudies = [
+  {
+    key: "pocketbooks",
+    company: "PocketBooks",
+    year: "2025 →",
+    metrics: [
+      { value: "2.5x", labelKey: "habitReaders" },
+      { value: "18% → 30%", labelKey: "firstDay" },
+      { value: "2.1x", labelKey: "weeklyReaders" },
+    ],
+    tags: ["Product Discovery", "Retention", "PostHog", "NestJS", "React Native", "LangGraph"],
+    image: "/pocketbooks.jpg",
+  },
   {
     key: "cxmapper",
     company: "CxMapper",
@@ -84,18 +96,6 @@ export const caseStudies = [
     ],
     tags: ["DDD", "Strangler Fig", "Spring", "Alfresco ECM", "Pega BPM", "Resilience4j", "Azure"],
     image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBRp7ppFPve3advuRwZm1CnaPXWOWW2nOtq-qsO4evRR5t3SWwcHgNi0PC-N1hpz8vDIwcDlHDr3O_ZIp9SZB6nR47y25yYbS2raGb6ibFtWYhyMTDSxMpzT8dizMMHFpccZsikoGAbmiri7u0-W0VF3hG76qbjliULuZPbySZ24lu4evDKv31Z9vxsrFfEtn0Om1aBYrLYCQmcn65tAATDyjnrSQGn-fyFKMKPkpDB2ADrqj3K4W5YRLsUsaJG9vWm-kt2ABxUSw",
-  },
-  {
-    key: "pocketbooks",
-    company: "PocketBooks",
-    year: "2025–2026",
-    metrics: [
-      { value: "3", labelKey: "aiSystems" },
-      { value: "20", labelKey: "agentIterations" },
-      { value: "7", labelKey: "candidateEngine" },
-    ],
-    tags: ["LangGraph", "OpenAI GPT-4o", "NestJS", "Stripe", "SQS"],
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBLN6N8N_9Eu8lmI2JOHZpEhHlxqJkWlLLudcqX05bGldCoNz4fxg1RvFR4u1ETdFVQ_5Xv4TqAXEHsXZLIvEVwXhPyQ89wAhPbsrVgMoWm1u3mbi95zzJcAhpDHutxG-8GnBLwcqPuo4mJ6LM2c0jL7SM7NFHH5gP4rVCJpedFNyD60Vss1bbbsLQSltd637sPRxU1voTSsXrXFWd3NDDDWNgd233_ZPiHuD911UCfiR78HmnWNF9WOiBI-Kjh4svrf_av0wuonA",
   },
   {
     key: "solcopernico",

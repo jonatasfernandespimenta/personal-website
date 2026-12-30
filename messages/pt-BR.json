@@ -8,10 +8,10 @@
     "getInTouch": "Fale Comigo"
   },
   "hero": {
-    "headline1": "Arquitetura Que Escala.",
-    "headline2": "IA Que Entrega.",
-    "headline3": "Engenharia Que Funciona.",
-    "subheadline": "Engenheiro Full-Stack Sênior & Arquiteto de IA. Ajudo empresas a projetar sistemas distribuídos, construir features de IA em produção e entregar produtos que crescem — e faço mentoria para devs que querem evoluir na carreira em arquitetura e IA. 6+ anos em escala enterprise.",
+    "headline1": "Produtos Que Valem a Pena.",
+    "headline2": "Arquitetura Que Escala.",
+    "headline3": "IA Que Entrega.",
+    "subheadline": "Engenheiro de Produto & Arquiteto de IA. Ajudo empresas a descobrir o que vale a pena construir, projetar e colocar em produção. Também faço mentoria para devs que querem evoluir na carreira em arquitetura e IA. 6+ anos em escala enterprise.",
     "cta1": "Agende uma Conversa",
     "cta2": "Veja Meu Trabalho"
   },
@@ -19,10 +19,10 @@
     "label": "Empresas que confiam"
   },
   "positioning": {
-    "heading1": "Arquitetura + IA.",
+    "heading1": "Produto + Arquitetura + IA.",
     "heading2": "Um Engenheiro Sênior.",
     "heading3": "Sem Overhead de Agência.",
-    "description": "Trabalho em todo o stack — de arquitetura de sistemas a features de IA em produção. Seja projetando um backend, construindo um copiloto de IA ou ajudando um time a entregar mais rápido, meu foco é resolver o problema real com a abordagem mais simples que funciona.",
+    "description": "Trabalho da conversa com o cliente até a produção: discovery, arquitetura, código e as métricas que mostram se ajudou. Seja projetando um backend, construindo um copiloto de IA ou ajudando um time a entregar mais rápido, meu foco é resolver o problema real com a abordagem mais simples que funciona.",
     "stats": {
       "yearsExp": "Anos de Exp",
       "systems": "Sistemas",
@@ -44,8 +44,8 @@
       "description": "Projetando a arquitetura certa para o seu problema — não a mais complexa. Monolitos quando resolvem, microsserviços só quando realmente precisa, e o meio-termo pragmático que a maioria dos times precisa na prática."
     },
     "product": {
-      "title": "Engenharia de Produto",
-      "description": "Execução full-stack do Figma à produção. Stacks modernas construídas para velocidade e manutenibilidade."
+      "title": "Discovery & Engenharia de Produto",
+      "description": "Da primeira entrevista com o cliente até a produção. Encontro o comportamento que vale mudar, construo a menor versão capaz de provar isso e meço o que aconteceu."
     },
     "integration": {
       "title": "Integração de Sistemas",
@@ -54,6 +54,26 @@
     "cto": {
       "title": "CTO Interino",
       "description": "Liderança técnica estratégica, roadmaps de contratação e cultura de engenharia para startups."
+    }
+  },
+  "process": {
+    "heading": "Como Eu Decido o Que Construir",
+    "description": "Consigo construir a maioria das minhas ideias. O difícil é escolher quais merecem.",
+    "listen": {
+      "title": "Ouvir quem parou",
+      "description": "Converso com quem desistiu e fico perto das palavras originais. Uma delas pode mudar a pergunta."
+    },
+    "cut": {
+      "title": "Cortar até o que preciso aprender",
+      "description": "A menor versão que responde à dúvida, com um lugar só no produto e um custo conhecido para manter."
+    },
+    "measure": {
+      "title": "Medir comportamento",
+      "description": "Coorte antes de total. Uma correlação me dá uma hipótese para testar, não uma meta para forçar."
+    },
+    "decide": {
+      "title": "Decidir, mesmo contra mim",
+      "description": "Digo antes o que me faria mudar de ideia. Quando o dado discorda, volto à versão anterior."
     }
   },
   "caseStudies": {
@@ -70,7 +90,7 @@
     "resilion": {
       "tag": "IA · IoT · Infraestrutura",
       "title": "Plataforma de Inteligência de Infraestrutura — Copiloto IA + Rede de Sensores IoT",
-      "description": "Contribuí diretamente na construção da plataforma Resilion, atuando em múltiplos sistemas: backend Nexus (Hono + PostgreSQL/TimescaleDB), dashboard de monitoramento Sentinel (Next.js 15 + Mapbox + Three.js), Copiloto IA (LangGraph com 15+ ferramentas e classificação de intenção), agente coletor de dados Ranger e gateway IoT Courier (agnóstico a protocolo FTP/SFTP/MQTT). Contribuí no design de um conjunto de 6 modelos ML para previsão de falhas.",
+      "description": "Contribuo com a plataforma Resilion em produto e engenharia. Montei o analytics de produto e ajudo a conduzir o discovery com clientes. Na engenharia, atuei em: backend Nexus (Hono + PostgreSQL/TimescaleDB), dashboard de monitoramento Sentinel (Next.js 15 + Mapbox + Three.js), Copiloto IA (LangGraph com 15+ ferramentas e classificação de intenção), agente coletor de dados Ranger e gateway IoT Courier (agnóstico a protocolo FTP/SFTP/MQTT). Contribuí no design de um conjunto de 6 modelos ML para previsão de falhas.",
       "systemsBuilt": "Sistemas Construídos",
       "aiTools": "Ferramentas IA",
       "mlModels": "Modelos ML"
@@ -92,12 +112,12 @@
       "boundedContexts": "Bounded Contexts"
     },
     "pocketbooks": {
-      "tag": "IA para Consumidor · SaaS",
-      "title": "3 Pipelines de IA — Recomendações, Retrospectivas & Planos de Leitura",
-      "description": "Construí três pipelines de IA em produção: um agente LangGraph de duas fases para planos de leitura (loops de tool-calling de 20 iterações contra a API do Google Books), um motor de recomendação com contexto ponderado por recência (GPT-4o, 7 candidatos mensais) e um gerador de retrospectiva com 13 campos de texto estruturados gerados por IA. Tudo assíncrono via SQS, com gate premium e multi-idioma.",
-      "aiSystems": "Sistemas de IA",
-      "agentIterations": "Iterações do Agente",
-      "candidateEngine": "Motor de Candidatos"
+      "tag": "Produto · Growth · IA",
+      "title": "Ajudando Pessoas a Criar o Hábito de Ler",
+      "description": "Conversei com leitores que nunca começaram, pararam, cancelaram ou pagaram, e refiz os primeiros dias em torno de uma leitura pequena. A métrica principal é quantas pessoas leem em 3 ou mais dias na semana. Os resultados comparam o fim de setembro com o fim de dezembro de 2026. Por trás: um agente LangGraph para planos de leitura, um motor de recomendação e retrospectivas geradas com IA.",
+      "habitReaders": "Leitores com Hábito",
+      "firstDay": "Leem no 1º Dia",
+      "weeklyReaders": "Leitores por Semana"
     },
     "solcopernico": {
       "tag": "Energia Solar · Enterprise",
