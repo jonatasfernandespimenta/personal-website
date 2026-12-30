@@ -2,7 +2,7 @@ export const stats = [
   { value: "6+", labelKey: "yearsExp" },
   { value: "50+", labelKey: "systems" },
   { value: "5+", labelKey: "aiSystems" },
-  { value: "2", labelKey: "products" },
+  { value: "4", labelKey: "products" },
   { value: "20%", labelKey: "awsReduction" },
   { value: "6", labelKey: "mlModels" },
 ];
@@ -51,8 +51,8 @@ export const caseStudies = [
   },
   {
     key: "resilion",
-    company: "Resilion / Koru",
-    year: "2025",
+    company: "Resilion",
+    year: "2025 →",
     metrics: [
       { value: "5", labelKey: "systemsBuilt" },
       { value: "15+", labelKey: "aiTools" },
@@ -87,7 +87,7 @@ export const caseStudies = [
   },
   {
     key: "pocketbooks",
-    company: "Pocket Books",
+    company: "PocketBooks",
     year: "2025–2026",
     metrics: [
       { value: "3", labelKey: "aiSystems" },
@@ -125,19 +125,29 @@ export const caseStudies = [
 
 export const products = [
   {
-    key: "pocketbooks",
-    name: "Pocket Books",
-    url: "https://www.livo.social/",
+    key: "gamelings",
+    name: "Gamelings",
+    url: "https://gamelings.app/",
   },
   {
-    key: "claudia",
-    name: "ClaudIA",
-    url: "https://github.com/jonatasfernandespimenta/ClaudIA",
+    key: "jorge",
+    name: "Jorge",
+    url: "https://www.jorge.rocks/",
+  },
+  {
+    key: "pocketbooks",
+    name: "PocketBooks",
+    url: "https://pocketbooks.io/",
   },
   {
     key: "cronock",
     name: "Cronock",
     url: "https://cronock.com/",
+  },
+  {
+    key: "claudia",
+    name: "ClaudIA",
+    url: "https://github.com/jonatasfernandespimenta/ClaudIA",
   },
   {
     key: "cmdmmo",

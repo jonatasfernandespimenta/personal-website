@@ -123,6 +123,14 @@
   "products": {
     "heading": "Produtos Que Eu Construí, Não Apenas Implantei",
     "explore": "Explorar",
+    "gamelings": {
+      "subtitle": "Aprenda Engines de Jogos Escrevendo Uma",
+      "description": "321 exercícios curtos de C++ sobre como uma engine de jogos funciona, da matemática e colisão ao pathfinding e 3D. O Clang roda no navegador, compilado para WebAssembly, então não há nada para instalar. Hono em Cloudflare Workers."
+    },
+    "jorge": {
+      "subtitle": "Base de Conhecimento para Times e Agentes de IA",
+      "description": "Um só contexto para a empresa inteira, lido e escrito por pessoas e por ferramentas de IA como Claude, ChatGPT, Codex e Cursor, via MCP. Liga os documentos em um grafo de conhecimento e recusa páginas que fogem do template."
+    },
     "pocketbooks": {
       "subtitle": "Plataforma de Leitura com IA",
       "description": "3 pipelines de IA em produção: agente LangGraph para planos de leitura, motor de recomendação GPT-4o e gerador de retrospectiva (como Spotify Wrapped para leitores). Backend NestJS, pagamentos Stripe."
@@ -132,8 +140,8 @@
       "description": "Assistente de produtividade CLI com arquitetura multi-agente LangGraph (Agente Principal, de Planejamento e de Resumo). Base de conhecimento RAG via banco vetorial Qdrant. Integrações com Google Calendar + Microsoft Calendar."
     },
     "cronock": {
-      "subtitle": "SaaS B2B2C de Agendamento",
-      "description": "Plataforma de agendamento para serviços de beleza e estética no Brasil. NestJS + PostgreSQL com DDD/Clean Architecture, app mobile React Native/Expo, pagamentos MercadoPago."
+      "subtitle": "SaaS de Gestão para Clínicas",
+      "description": "Agenda, agendamento online, pagamentos e base de pacientes para clínicas no Brasil. NestJS + PostgreSQL com DDD/Clean Architecture, app mobile React Native/Expo, pagamentos MercadoPago."
     },
     "cmdmmo": {
       "subtitle": "MMORPG no Terminal",
@@ -175,8 +183,8 @@
   },
   "about": {
     "heading": "A Versão Curta",
-    "p1": "Comecei a programar aos 12 anos com RPG Maker e a construir redes neurais aos 17. Essa curiosidade se transformou em uma carreira que abrange arquitetura enterprise, engenharia de IA e desenvolvimento de produtos — construindo plataformas de comunicação em massa para empresas como SulAmérica e Caixa Seguradora, uma plataforma de inteligência IoT com copiloto de IA na Koru, e reduzindo um fluxo de documentos de 12 meses para 2 meses na Zurich Santander.",
-    "p2": "Hoje trabalho com empresas de todos os tamanhos — de startups a enterprises — que precisam de alguém para arquitetar sistemas escaláveis, entregar features reais e desbloquear seus times de engenharia. Também construo meus próprios produtos: Pocket Books (plataforma de leitura com features de IA), Cronock (SaaS B2B2C de agendamento) e ClaudIA (assistente multi-agente open source). Os melhores engenheiros entendem o que significa ser dono de algo de ponta a ponta.",
+    "p1": "Comecei a programar aos 12 anos com RPG Maker e a construir redes neurais aos 17. Essa curiosidade se transformou em uma carreira que abrange arquitetura enterprise, engenharia de IA e desenvolvimento de produtos — construindo plataformas de comunicação em massa para empresas como SulAmérica e Caixa Seguradora, uma plataforma de inteligência IoT com copiloto de IA na Resilion, e reduzindo um fluxo de documentos de 12 meses para 2 meses na Zurich Santander.",
+    "p2": "Hoje trabalho na Resilion, em uma plataforma de gestão de risco para linhas de transmissão de energia. Ela foi incubada na Koru, no Canadá, e em 2026 passou para um time 100% brasileiro. Também trabalho com empresas de todos os tamanhos — de startups a enterprises — que precisam de alguém para arquitetar sistemas escaláveis, entregar features reais e desbloquear seus times de engenharia. Também construo meus próprios produtos: Gamelings (aprenda engines de jogos escrevendo uma), Jorge (base de conhecimento para times e agentes de IA), PocketBooks (plataforma de leitura com features de IA) e Cronock (gestão para clínicas). Os melhores engenheiros entendem o que significa ser dono de algo de ponta a ponta.",
     "credentials": "MBA em Arquitetura de Software (2025) · MBA em Engenharia de IA (2026) · Português (nativo) · Inglês (fluente)"
   },
   "contact": {

@@ -123,6 +123,14 @@
   "products": {
     "heading": "Products I've Built, Not Just Deployed",
     "explore": "Explore",
+    "gamelings": {
+      "subtitle": "Learn Game Engines by Writing One",
+      "description": "321 short C++ exercises on how game engines work, from math and collision to pathfinding and 3D. Clang runs in the browser, compiled to WebAssembly, so there is nothing to install. Hono on Cloudflare Workers."
+    },
+    "jorge": {
+      "subtitle": "Knowledge Base for Teams and AI Agents",
+      "description": "One shared context for the whole company, read and written by people and by AI tools such as Claude, ChatGPT, Codex and Cursor over MCP. Links documents in a knowledge graph and rejects pages that break their template."
+    },
     "pocketbooks": {
       "subtitle": "AI-Powered Reading Platform",
       "description": "3 production AI pipelines: LangGraph reading plan agent, GPT-4o book recommendation engine, and retrospective generator (like Spotify Wrapped for readers). NestJS backend, Stripe payments."
@@ -132,8 +140,8 @@
       "description": "CLI productivity assistant with LangGraph multi-agent architecture (Main, Planning, Summary agents). RAG knowledge base via Qdrant vector database. Google Calendar + Microsoft Calendar integrations."
     },
     "cronock": {
-      "subtitle": "B2B2C Appointment Booking SaaS",
-      "description": "Appointment booking platform for beauty and aesthetic services in Brazil. NestJS + PostgreSQL with DDD/Clean Architecture, React Native/Expo mobile app, MercadoPago payments."
+      "subtitle": "Clinic Management SaaS",
+      "description": "Scheduling, online booking, payments and patient records for clinics in Brazil. NestJS + PostgreSQL with DDD/Clean Architecture, React Native/Expo mobile app, MercadoPago payments."
     },
     "cmdmmo": {
       "subtitle": "Terminal-Based MMORPG",
@@ -175,8 +183,8 @@
   },
   "about": {
     "heading": "The Short Version",
-    "p1": "I started coding at 12 with RPG Maker and building neural networks by 17. That curiosity turned into a career spanning enterprise architecture, AI engineering, and product development — building mass communication platforms for companies like SulAmérica and Caixa Seguradora, an IoT intelligence platform with AI copilot at Koru, and reducing a 12-month document workflow to 2 months at Zurich Santander.",
-    "p2": "Today I work with companies of all sizes — from startups to enterprises — who need someone to architect scalable systems, ship real features, and unblock their engineering teams. I also build my own products: Pocket Books (a reading platform with AI features), Cronock (a B2B2C booking SaaS), and ClaudIA (an open-source multi-agent assistant). The best engineers understand what it means to own something end-to-end.",
+    "p1": "I started coding at 12 with RPG Maker and building neural networks by 17. That curiosity turned into a career spanning enterprise architecture, AI engineering, and product development — building mass communication platforms for companies like SulAmérica and Caixa Seguradora, an IoT intelligence platform with AI copilot at Resilion, and reducing a 12-month document workflow to 2 months at Zurich Santander.",
+    "p2": "Today I work at Resilion, on a risk management platform for power transmission lines. It was incubated at Koru, in Canada, and in 2026 an all-Brazilian team took over. I also work with companies of all sizes — from startups to enterprises — who need someone to architect scalable systems, ship real features, and unblock their engineering teams. I also build my own products: Gamelings (learn game engines by writing one), Jorge (a knowledge base for teams and AI agents), PocketBooks (a reading platform with AI features), and Cronock (clinic management). The best engineers understand what it means to own something end-to-end.",
     "credentials": "MBA in Software Architecture (2025) · MBA in AI Engineering (2026) · Portuguese (native) · English (fluent)"
   },
   "contact": {
