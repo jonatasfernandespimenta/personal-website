@@ -1,5 +1,5 @@
 export const stats = [
-  { value: "6+", labelKey: "yearsExp" },
+  { value: "8+", labelKey: "yearsExp" },
   { value: "50+", labelKey: "systems" },
   { value: "5+", labelKey: "aiSystems" },
   { value: "4", labelKey: "products" },
